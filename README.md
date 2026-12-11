@@ -277,7 +277,7 @@ sys:
   title: 示例系统
 ```
 
-列表型配置（如 `spring.autoconfigure.exclude`）是整体替换而非合并，覆盖时要把 lib 里的值一起写上。详见框架文档 `docs/open-admin/config.md` 的「覆盖框架默认值」。
+列表型配置（如 `spring.autoconfigure.exclude`）是整体替换而非合并，覆盖时要把 lib 里的值一起写上。详见[框架配置文档](https://github.com/jiangood/open-admin/blob/main/docs/open-admin/config.md)的「覆盖框架默认值」。
 
 | 配置 | 说明 | 默认 |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 本文件为 AI 编程助手（opencode / Claude Code 等）提供本业务项目的开发指引。
 
-> 本文件由 open-admin 框架在业务项目启动后端时自动生成（仅当不存在时生成，不覆盖本地自定义内容）；升级框架后新版本会在 `docs/open-admin/AGENTS.md` 提供更新版本文档。
+> 本文件由 open-admin 框架在业务项目启动后端时自动生成（仅当不存在时生成，不覆盖本地自定义内容）。框架文档与 skills 不再随项目同步，统一见框架仓库。
 
 ## 项目概览
 
@@ -18,20 +18,12 @@
 
 ## 框架文档
 
-- 本目录框架文档：`docs/open-admin/`（guide / api / config / development）
+- 框架文档：https://github.com/jiangood/open-admin/tree/main/docs/open-admin （guide / api / config / development）
 - 框架仓库：https://github.com/jiangood/open-admin
 
 ## opencode Skills
 
-本项目自带 opencode skills（由框架自动同步到 `.opencode/skills/`，升级后启动后端自动更新）：
-
-| Skill | 用途 |
-|-------|------|
-| `oa-crud` | 创建 CRUD 业务模块（Entity→Repository→Service→Controller→前端页面→菜单配置） |
-| `oa-upgrade` | 升级框架版本（依赖版本 + 代码迁移 + 验证） |
-| `oa-upgrade-docs` | 同步框架 skills 与 docs 到业务项目（从 GitHub Release 下载 framework-files.zip） |
-
-使用 opencode 进行开发时，优先调用上述 skill。
+项目不再内置 `oa-*` skills；需要时从框架仓库 `.opencode/skills/` 获取。
 
 ## 开发规范
 
@@ -40,7 +32,7 @@
 - Controller 统一返回 `AjaxResult`，权限用 `@HasPermission("resource:action")`
 - 前端优先使用框架组件：`ProTable`、`Page`、`Field*`、`PermActions`
 - 权限码全小写两段式 `{资源}:{操作}`（如 `biz-customer:read`）
-- 详细规范见 `docs/open-admin/development.md`
+- 详细规范见[框架开发规范](https://github.com/jiangood/open-admin/blob/main/docs/open-admin/development.md)
 
 ## 常用命令
 
